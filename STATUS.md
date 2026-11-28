@@ -1,5 +1,40 @@
+Last Updated: 2026-11-28
+Last Recorded: wo-20261128-70d7e4ae — Prototype for a pitch: Test whether your Phi proxy just measures signal power
 
 ---
+
+<!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
+## Work orders
+
+_Generated 2026-11-28T23:42:26.831Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+
+**Project:** hirm (HIRM, research)
+
+### Waiting on David
+
+Nothing.
+
+### In flight
+
+| Order | Project | State | Title | Updated |
+|---|---|---|---|---|
+| `wo-20261128-7972b295` | hirm | drafted | Intention: MC Paper 4 additive audit COMPLETE on Sleep-EDF (94K epochs, 9 subjects). R dimension has | 2026-11-28 |
+| `wo-20261128-f9dca438` | hirm | drafted | Intention: HIRM research backlog. P0 (blocks publication): prior art deep-read (Tononi IIT 3.0/4.0, D | 2026-11-28 |
+
+### Receipts
+
+None.
+
+### Open kickbacks
+
+None.
+
+### Recently recorded (last 30 days)
+
+- 2026-11-28 `wo-20261128-70d7e4ae` **Prototype for a pitch: Test whether your Phi proxy just measures signal power** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#2](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/2), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#3](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/3) · merged, checks none (no CI on this repo)
+
+<!-- work-orders:recorded wo-20261128-70d7e4ae -->
+<!-- work-orders:end -->
 
 ## ARCHITECTURAL RECKONING — Added 2026-05-31, UPDATED 2026-07-07
 
