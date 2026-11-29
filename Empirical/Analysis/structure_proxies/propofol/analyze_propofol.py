@@ -11,7 +11,11 @@ leave-one-participant-out logistic regression.
 import argparse, csv, json, sys
 from collections import defaultdict
 from pathlib import Path
-import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import _venv  # noqa: E402
+_venv.activate_from_argv()  # optional --venv DIR, before numpy/scipy load
+import numpy as np  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from analyze_candidates import spearman, cohen, ranks  # noqa: E402
