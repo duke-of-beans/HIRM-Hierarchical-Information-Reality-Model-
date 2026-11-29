@@ -1,5 +1,5 @@
 # HIRM — BACKLOG
-**Last Updated:** 2026-07-07
+**Last Updated:** 2026-11-29
 **Canonical. Single source of truth.**
 
 ---
@@ -9,9 +9,13 @@
 - [x] Identify hidden zero epochs (additive says conscious, mult says not) — 2,023 found (2.1%) — 2026-07-07
 - [x] R independence analysis: R has Cohen's d = -0.020, optimal exponent = 0 — 2026-07-07
 - [x] Fit exponents empirically: best Φ^2 × R^0 × D^0.2 (ρ=0.804 vs unit ρ=0.778) — 2026-07-07
-- [ ] Replace R proxy with permutation entropy or recurrence determinism (see RECALIBRATION_ROUND3_HANDOFF.md)
-- [ ] Re-run additive audit with new R proxy — if R shows d > 0.5 and low Φ correlation, keep 3D; else accept 2D
-- [ ] Investigate Φ–D correlation (r=0.822): proxy entanglement or genuine 1D manifold?
+- [x] ~~Replace R proxy with permutation entropy or recurrence determinism~~ — ruled out 2026-11-29: both read power (keep 96–97% of stage separation on phase-randomised surrogates, r 0.87 / −0.93 with Φ). See Empirical/Results/Structure_Proxies/README.md
+- [x] Surrogate-test 9 structure-sensitive candidates (PE, WPE, MSE, RQA DET, LZC_norm, TREV, wSMI, STE, Granger) — only Granger coupling passes — 2026-11-29
+- [x] Re-run additive audit with the passing candidate (Granger) — 2-D manifold (power + coupling); mult vs add flips with normalisation — 2026-11-29
+- [x] Investigate Φ–D correlation: both read the power spectrum (phase randomization, PR #5) — proxy entanglement, not evidence of a 1-D manifold — 2026-11-29
+- [ ] Decide R: drop it, or rebuild it as a cross-channel measure once ≥ 20-channel data is in hand
+- [ ] Decide what Granger's direction means for HIRM (coupling rises in deep sleep): reframe the integration axis as integration–differentiation balance, or treat coupling as its own axis
+- [ ] Add normalisation sensitivity (min-max vs rank flips mult/add) to the MC Paper 4 audit report in the multiplicative-composition repo
 
 ## P0 — Manuscript: Cite MC Papers 1-4 as Foundation
 - [ ] Update HIRM main paper: reframe multiplicative form as proven law (cite MC Paper 1 uniqueness proof)
@@ -23,7 +27,7 @@
 - [ ] RC-03: Information geometry axis discovery — Fisher metric on EEG data
 - [ ] RC-04: Reinterpret C_critical as geometric property of manifold
 - [ ] RC-05: Reframe 22 predictions — which survive without R?
-- [ ] Cambridge 91-channel dataset: download and validate (richer manifold)
+- [ ] Cambridge 91-channel dataset: download and validate (richer manifold) — now the main path for testing wSMI / transfer entropy / Granger across regions
 - [ ] Deep sedation EEG data (propofol) for cliff-vs-slope test
 
 ## P1 — Adversarial Prior Art
@@ -46,6 +50,8 @@
 - [ ] CCS: resolve additive contradiction or justify substitutability
 
 ## DONE
+- [x] Canonical (scipy/mne) rerun of phase-randomization control matches numpy rebuild to 4 decimals — 2026-11-29
+- [x] Structure-proxy candidate search + audit rerun — Empirical/Results/Structure_Proxies/ — 2026-11-29
 - [x] MC Paper 4 Additive Audit on Sleep-EDF — 94,182 epochs, 9 subjects, 17 recordings — 2026-07-07
 - [x] Audit report written: Empirical/Results/MC_Additive_Audit/ADDITIVE_AUDIT_REPORT.md — 2026-07-07
 - [x] Exponent fitting: grid search over multiplicative, additive, 2D, and single-variable models — 2026-07-07

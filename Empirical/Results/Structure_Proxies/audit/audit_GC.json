@@ -1,0 +1,173 @@
+{
+ "n_epochs": 13582,
+ "n_subjects": 9,
+ "candidates": [
+  "GC"
+ ],
+ "spearman_vs_stage": {
+  "Phi": 0.7808,
+  "D_eff": 0.6143,
+  "R_obs": 0.2949,
+  "GC": -0.539
+ },
+ "majority_baseline_pct": 54.99,
+ "models": {
+  "Phi": {
+   "single": {
+    "accuracy_pct": 79.04,
+    "balanced_at_that_cut_pct": 79.23,
+    "best_balanced_pct": 79.77
+   }
+  },
+  "Phi*D*R (original)": {
+   "mult": {
+    "accuracy_pct": 75.94,
+    "balanced_at_that_cut_pct": 76.87,
+    "best_balanced_pct": 76.9
+   },
+   "add": {
+    "accuracy_pct": 74.21,
+    "balanced_at_that_cut_pct": 74.92,
+    "best_balanced_pct": 75.05
+   },
+   "rho_mult": 0.7136,
+   "rho_add": 0.6697,
+   "mult_rank_norm": {
+    "accuracy_pct": 72.12,
+    "balanced_at_that_cut_pct": 72.65,
+    "best_balanced_pct": 72.82
+   },
+   "add_rank_norm": {
+    "accuracy_pct": 73.45,
+    "balanced_at_that_cut_pct": 74.03,
+    "best_balanced_pct": 74.1
+   }
+  },
+  "GC": {
+   "single": {
+    "accuracy_pct": 76.72,
+    "balanced_at_that_cut_pct": 75.77,
+    "best_balanced_pct": 76.09
+   }
+  },
+  "Phi*GC": {
+   "mult": {
+    "accuracy_pct": 81.5,
+    "balanced_at_that_cut_pct": 80.44,
+    "best_balanced_pct": 81.47
+   },
+   "add": {
+    "accuracy_pct": 84.03,
+    "balanced_at_that_cut_pct": 83.44,
+    "best_balanced_pct": 83.92
+   },
+   "rho_mult": 0.7996,
+   "rho_add": 0.7805,
+   "mult_rank_norm": {
+    "accuracy_pct": 84.54,
+    "balanced_at_that_cut_pct": 84.07,
+    "best_balanced_pct": 84.13
+   },
+   "add_rank_norm": {
+    "accuracy_pct": 83.87,
+    "balanced_at_that_cut_pct": 83.0,
+    "best_balanced_pct": 83.35
+   }
+  },
+  "Phi*D*GC (R replaced)": {
+   "mult": {
+    "accuracy_pct": 78.22,
+    "balanced_at_that_cut_pct": 78.95,
+    "best_balanced_pct": 78.95
+   },
+   "add": {
+    "accuracy_pct": 79.11,
+    "balanced_at_that_cut_pct": 79.67,
+    "best_balanced_pct": 79.75
+   },
+   "rho_mult": 0.7493,
+   "rho_add": 0.7487,
+   "mult_rank_norm": {
+    "accuracy_pct": 82.27,
+    "balanced_at_that_cut_pct": 82.21,
+    "best_balanced_pct": 82.32
+   },
+   "add_rank_norm": {
+    "accuracy_pct": 81.08,
+    "balanced_at_that_cut_pct": 80.11,
+    "best_balanced_pct": 80.45
+   }
+  }
+ },
+ "loso_balanced_accuracy_pct": {
+  "Phi": 78.23,
+  "Phi+D+R": 81.19,
+  "GC": 72.91,
+  "Phi+GC": 82.05,
+  "Phi+D+GC": 83.39
+ },
+ "pearson_matrix": {
+  "Phi": {
+   "Phi": 1.0,
+   "D_eff": 0.862,
+   "R_obs": 0.408,
+   "GC": -0.459
+  },
+  "D_eff": {
+   "Phi": 0.862,
+   "D_eff": 1.0,
+   "R_obs": 0.564,
+   "GC": -0.323
+  },
+  "R_obs": {
+   "Phi": 0.408,
+   "D_eff": 0.564,
+   "R_obs": 1.0,
+   "GC": -0.108
+  },
+  "GC": {
+   "Phi": -0.459,
+   "D_eff": -0.323,
+   "R_obs": -0.108,
+   "GC": 1.0
+  }
+ },
+ "spearman_matrix": {
+  "Phi": {
+   "Phi": 1.0,
+   "D_eff": 0.889,
+   "R_obs": 0.439,
+   "GC": -0.523
+  },
+  "D_eff": {
+   "Phi": 0.889,
+   "D_eff": 1.0,
+   "R_obs": 0.567,
+   "GC": -0.359
+  },
+  "R_obs": {
+   "Phi": 0.439,
+   "D_eff": 0.567,
+   "R_obs": 1.0,
+   "GC": -0.09
+  },
+  "GC": {
+   "Phi": -0.523,
+   "D_eff": -0.359,
+   "R_obs": -0.09,
+   "GC": 1.0
+  }
+ },
+ "pca_spearman_eigenvalues": [
+  2.517,
+  0.937,
+  0.461,
+  0.085
+ ],
+ "pca_share_first_pc_pct": 62.9,
+ "partial_spearman_vs_stage_given_Phi": {
+  "D_eff": -0.2785,
+  "R_obs": -0.0856,
+  "GC": -0.2448
+ }
+}
