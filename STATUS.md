@@ -1,4 +1,4 @@
-Last Updated: 2026-11-29
+Last Updated: 2026-11-29 (structure-proxy candidates and audit rerun)
 Last Recorded: wo-20261129-4c44a424 — Run phase-randomization control on real Sleep-EDF data
 
 ---
@@ -81,6 +81,19 @@ Three interpretations:
 2. The proxies are entangled (LZC for Φ and spectral entropy for D measure overlapping signal properties)
 3. Sleep-EDF data lacks the state diversity to reveal independent axes (need anesthesia, psychedelic, or pathological data)
 
+### Proxy structure checks — 2026-11-29
+
+**Phase randomization (PR #5):** Phi, D_eff and R_obs all keep their sleep-stage separation on surrogates that share only the power spectrum with the EEG. They read power, not structure. Confirmed 2026-11-29 with the canonical scipy/mne code: every statistic matches the numpy rebuild to four decimals.
+
+**Structure-sensitive candidates** (`Empirical/Results/Structure_Proxies/README.md`, wo-20261129-06d1ae14):
+- Permutation entropy, weighted PE, multiscale entropy, recurrence determinism and EEG-only LZC also read power (keep 96–120% of separation on surrogates; r 0.64–0.96 with Phi). Replacing R with PE or DET would duplicate Phi.
+- Granger coupling between the two EEG channels is the only candidate that passes (rho −0.52 real, keeps 16% on independent surrogates). It is linear coupling and it rises in deep sleep, so it is a synchrony axis, not an integration-rises-with-consciousness axis.
+- Granger is a genuine second axis: r −0.52 with Phi, partial rho −0.24 beyond Phi, held-out-subject balanced accuracy 78.2% (Phi) → 82.1% (Phi + GC).
+- Nonlinear measures (time-reversal asymmetry, wSMI, symbolic TE, surrogate-normalised LZC) collapse on surrogates but separate stages weakly (|rho| ≤ 0.29) with two EEG channels.
+- Multiplicative vs additive flips with normalisation (min-max: add wins by 2.5 pts; rank: mult wins by 0.7), for the original Phi×D×R too. Sleep-EDF does not separate the two forms.
+
+**Current read:** with available proxies the manifold is 2-D (power/complexity + coupling), R adds nothing, and the form test needs richer data (high-density, propofol LOC).
+
 ### What HIRM v2 Looks Like
 
 "The multiplicative form is the unique composition function for emergence (proven axiomatically, derived from information geometry, validated across 8 domains). Consciousness is one instance. The dimensions are empirical coordinates on the consciousness manifold, identified by maximizing the Fisher information structure of neural data. The exponents are fitted, not assumed. The critical threshold is a geometric property of the manifold."
@@ -91,7 +104,7 @@ See: `Empirical/Results/MC_Additive_Audit/ADDITIVE_AUDIT_REPORT.md`
 
 ### Dependencies
 - Multiplicative composition Paper 1 on arXiv (establishes the general result HIRM cites)
-- Better R measure (permutation entropy, recurrence determinism, or transfer entropy) OR decision to drop R
+- Better R measure OR decision to drop R. Permutation entropy and recurrence determinism are ruled out (they read power, r ≥ 0.87 with Phi — 2026-11-29); cross-channel coupling needs more than two EEG channels
 - Φ–D decorrelation: need to determine if these are genuinely different constructs or proxy artifacts
 - Deep sedation EEG data (propofol with actual LOC) for cliff-vs-slope test
 - Cambridge 91-channel high-density dataset for richer manifold estimation

@@ -1,0 +1,43 @@
+{
+  "n_recordings": 18,
+  "n_epochs": 2108,
+  "n_surrogates_per_epoch": 3,
+  "per_metric": {
+    "Phi": {
+      "spearman_vs_stage_real": 0.8065397029198214,
+      "spearman_vs_stage_surrogate": 0.7634414325717309,
+      "cohens_d_W_vs_N3N4_real": 4.144739970844795,
+      "cohens_d_W_vs_N3N4_surrogate": 3.892514173438435,
+      "cohens_d_conscious_vs_unconscious_real": 1.8880307769074944,
+      "cohens_d_conscious_vs_unconscious_surrogate": 1.6629665620009648,
+      "spearman_vs_stage_single_surrogate": 0.7629624632438516,
+      "cohens_d_W_vs_N3N4_single_surrogate": 3.8986305758236224,
+      "pearson_real_vs_surrogate_per_epoch": 0.961181880181068,
+      "mean_abs_pct_change_per_epoch": 7.764444945135689
+    },
+    "D_eff": {
+      "spearman_vs_stage_real": 0.6751068394873372,
+      "spearman_vs_stage_surrogate": 0.6758362215667708,
+      "cohens_d_W_vs_N3N4_real": 3.165355896111898,
+      "cohens_d_W_vs_N3N4_surrogate": 3.180259202703324,
+      "cohens_d_conscious_vs_unconscious_real": 1.3775307445735685,
+      "cohens_d_conscious_vs_unconscious_surrogate": 1.3764199901852538,
+      "spearman_vs_stage_single_surrogate": 0.6755161076012876,
+      "cohens_d_W_vs_N3N4_single_surrogate": 3.1773680380181615,
+      "pearson_real_vs_surrogate_per_epoch": 0.9975809888234076,
+      "mean_abs_pct_change_per_epoch": 0.7703059260129884
+    },
+    "R_obs": {
+      "spearman_vs_stage_real": 0.364060738416333,
+      "spearman_vs_stage_surrogate": 0.5106189354872747,
+      "cohens_d_W_vs_N3N4_real": 0.6786038603634559,
+      "cohens_d_W_vs_N3N4_surrogate": 1.0964691153319028,
+      "cohens_d_conscious_vs_unconscious_real": 0.5344603158108034,
+      "cohens_d_conscious_vs_unconscious_surrogate": 0.7658918127803712,
+      "spearman_vs_stage_single_surrogate": 0.4615316247539638,
+      "cohens_d_W_vs_N3N4_single_surrogate": 0.9573102179983476,
+      "pearson_real_vs_surrogate_per_epoch": 0.7326736189922431,
+      "mean_abs_pct_change_per_epoch": 1.0811884886166125
+    }
+  }
+}
