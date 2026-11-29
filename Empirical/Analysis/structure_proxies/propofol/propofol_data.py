@@ -40,7 +40,8 @@ def load_labels(root, labels_csv=None):
     if labels_csv:
         out = {}
         for r in csv.DictReader(open(labels_csv)):
-            out[Path(r['file']).stem] = {'level': int(r['level']), 'hitrate': float(r.get('hitrate') or 'nan'),
+            f = r['file']
+            out[f[:-4] if f.lower().endswith('.set') else f] = {'level': int(r['level']), 'hitrate': float(r.get('hitrate') or 'nan'),
                                          'conc': float(r.get('conc') or 'nan'), 'participant': r.get('participant')}
         return out
     from scipy.io import loadmat
@@ -54,7 +55,10 @@ def load_labels(root, labels_csv=None):
         if v.dtype == object and v.ndim == 2 and v.shape[1] >= 2:
             out = {}
             for row in v:
-                stem = Path(_cellstr(row[0])).stem
+                # names look like '02-2010-anest 20100210 135.003': the '.003' is part of
+                # the name (the .set file is '...135.003.set'), so strip only a '.set' suffix
+                name = _cellstr(row[0])
+                stem = name[:-4] if name.lower().endswith('.set') else name
                 out[stem] = {'level': int(_num(row[1])),
                              'conc': _num(row[2]) if v.shape[1] > 2 else float('nan'),
                              'hitrate': _num(row[4]) if v.shape[1] > 4 else float('nan')}
@@ -84,3 +88,9 @@ def load_epochs(set_path, epoch_s=10.0):
 
 def find_sets(root):
     return sorted(Path(root).rglob('*.set'))
+
+
+def set_key(path):
+    """Label key for a .set file: its name without the '.set' suffix only."""
+    n = Path(path).name
+    return n[:-4] if n.lower().endswith('.set') else n
