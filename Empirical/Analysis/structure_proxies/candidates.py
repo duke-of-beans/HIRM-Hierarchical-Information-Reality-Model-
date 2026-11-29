@@ -21,7 +21,13 @@ import math
 from itertools import permutations
 import numpy as np
 from scipy.spatial import cKDTree
-from numba import njit
+try:
+    from numba import njit
+except ImportError:  # numba only speeds up the LZC and RQA loops; results are identical without it
+    def njit(*args, **kwargs):
+        if args and callable(args[0]):
+            return args[0]
+        return lambda f: f
 
 EEG = (0, 1)  # Fpz-Cz, Pz-Oz in the [Fpz-Cz, Pz-Oz, EOG] channel order used everywhere
 
