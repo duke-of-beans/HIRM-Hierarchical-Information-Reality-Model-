@@ -27,7 +27,7 @@
 - [ ] RC-03: Information geometry axis discovery — Fisher metric on EEG data
 - [ ] RC-04: Reinterpret C_critical as geometric property of manifold
 - [ ] RC-05: Reframe 22 predictions — which survive without R?
-- [ ] Cambridge 91-channel dataset: download and validate (richer manifold) — now the main path for testing wSMI / transfer entropy / Granger across regions
+- [ ] Cambridge 91-channel dataset: download and validate (richer manifold) — now the main path for testing wSMI / transfer entropy / Granger across regions. Pipeline ready 2026-11-29: Empirical/Analysis/structure_proxies/propofol/ (EEGLAB loader, all-pairs wSMI, regional Granger, spatiotemporal LZ, surrogate test + audit; synthetic tests pass). Waiting on the 3.44 GB download to G7 D:\Datasets\cambridge-propofol (cloud egress and the fleet lane both refuse the download)
 - [ ] Deep sedation EEG data (propofol) for cliff-vs-slope test
 
 ## P1 — Adversarial Prior Art
