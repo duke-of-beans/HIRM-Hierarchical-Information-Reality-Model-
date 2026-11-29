@@ -65,3 +65,7 @@ Code/__init__.py
 
 # --- INTERNAL PROTOCOL DRAFTS (keep research methodology, skip workflow ops) ---
 Protocols/EXPERIMENTAL_PROTOCOLS_SESSION24.md
+# --- Python build artefacts and local run scratch ---
+__pycache__/
+*.pyc
+propofol_runs/
