@@ -1,12 +1,12 @@
-Last Updated: 2026-11-29 (structure-proxy candidates and audit rerun)
-Last Recorded: wo-20261129-4c44a424 — Run phase-randomization control on real Sleep-EDF data
+Last Updated: 2026-11-29
+Last Recorded: wo-20261129-06d1ae14 — Find HIRM proxies that read structure, not power; rerun MC audit with them
 
 ---
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-11-29T07:42:14.684Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-11-29T10:44:35.080Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** hirm (HIRM, research)
 
@@ -18,6 +18,7 @@ Nothing.
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
+| `wo-20261129-c7698cd4` | hirm | blocked | Download Cambridge propofol EEG to G7 D:\ and inventory it | 2026-11-29 |
 | `wo-20261128-7972b295` | hirm | drafted | Intention: MC Paper 4 additive audit COMPLETE on Sleep-EDF (94K epochs, 9 subjects). R dimension has | 2026-11-28 |
 | `wo-20261128-f9dca438` | hirm | drafted | Intention: HIRM research backlog. P0 (blocks publication): prior art deep-read (Tononi IIT 3.0/4.0, D | 2026-11-28 |
 
@@ -31,10 +32,11 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-11-29 `wo-20261129-06d1ae14` **Find HIRM proxies that read structure, not power; rerun MC audit with them** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#7](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/7), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#8](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/8) · merged, checks green
 - 2026-11-29 `wo-20261129-4c44a424` **Run phase-randomization control on real Sleep-EDF data** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#5](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/5) · merged, checks green
 - 2026-11-28 `wo-20261128-70d7e4ae` **Prototype for a pitch: Test whether your Phi proxy just measures signal power** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#2](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/2), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#3](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/3) · merged, checks none (no CI on this repo)
 
-<!-- work-orders:recorded wo-20261128-70d7e4ae wo-20261129-4c44a424 -->
+<!-- work-orders:recorded wo-20261128-70d7e4ae wo-20261129-06d1ae14 wo-20261129-4c44a424 -->
 <!-- work-orders:end -->
 
 ## ARCHITECTURAL RECKONING — Added 2026-05-31, UPDATED 2026-07-07
