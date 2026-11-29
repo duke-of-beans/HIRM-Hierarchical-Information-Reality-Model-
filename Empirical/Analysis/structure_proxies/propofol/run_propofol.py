@@ -49,14 +49,14 @@ def one(job):
         if 'iaaft' in kinds:
             conds.append(('iaaft', C.iaaft_surrogate(ep, rng)))
         for kind, e in conds:
-            r = {'file': path.stem, 'participant': lab.get('participant') or _participant(path.stem, part_re),
+            r = {'file': P.set_key(path), 'participant': lab.get('participant') or _participant(path.stem, part_re),
                  'level': lab['level'], 'hitrate': lab['hitrate'], 'epoch': int(i), 'kind': kind}
             r.update(M.score_epoch(e, sf, pairs, regions, rng))
             rows.append(r)
-    with (Path(out_dir) / f'{path.stem}.csv').open('w', newline='') as fh:
+    with (Path(out_dir) / f'{P.set_key(path)}.csv').open('w', newline='') as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader(); w.writerows(rows)
-    return path.stem, len(idx), len(pairs[0]), round(time.time() - t0)
+    return P.set_key(path), len(idx), len(pairs[0]), round(time.time() - t0)
 
 
 if __name__ == '__main__':
@@ -71,15 +71,21 @@ if __name__ == '__main__':
     ap.add_argument('--kinds', default='ft_ind,ft_mv,iaaft', help='surrogate types; empty for real only')
     ap.add_argument('--participant-regex', default=r'^(\d+)', help='group 1 of this on the file stem is the participant id')
     ap.add_argument('--procs', type=int, default=4)
+    ap.add_argument('--start', type=int, default=0, help='first file index (sorted) to score, for running in chunks')
+    ap.add_argument('--stop', type=int, default=None, help='one past the last file index to score')
     a = ap.parse_args()
     labels = P.load_labels(a.data, a.labels)
     sets = P.find_sets(a.data)
-    missing = [s.stem for s in sets if s.stem not in labels]
+    missing = [P.set_key(s) for s in sets if P.set_key(s) not in labels]
     if missing:
         sys.exit(f'no label for {len(missing)} files, e.g. {missing[:3]}')
     Path(a.out).mkdir(parents=True, exist_ok=True)
     kinds = [k for k in a.kinds.split(',') if k]
-    jobs = [(s, labels[s.stem], a.per_file, a.seed + k, a.min_dist, a.n_regions, a.out, kinds, a.participant_regex) for k, s in enumerate(sets)]
+    jobs = [(s, labels[P.set_key(s)], a.per_file, a.seed + k, a.min_dist, a.n_regions, a.out, kinds, a.participant_regex)
+            for k, s in enumerate(sets)
+            if a.start <= k < (a.stop if a.stop is not None else len(sets))
+            and not (Path(a.out) / f'{P.set_key(s)}.csv').exists()]  # already scored files are skipped, so a rerun resumes
+    print(f'{len(sets)} files, scoring {len(jobs)}', flush=True)
     with Pool(a.procs) as pool:
         for res in pool.imap_unordered(one, jobs):
             print(*res, flush=True)

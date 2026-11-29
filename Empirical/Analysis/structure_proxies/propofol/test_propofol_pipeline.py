@@ -74,7 +74,7 @@ def _fake_dataset(root, rng):
             data = 1e-5 * (rng.normal(size=(n_ep, len(names), 2500)) + slow * src)
             ep = mne.EpochsArray(data, info, verbose='ERROR')
             ep.set_montage('GSN-HydroCel-128')
-            f = Path(root) / f'{subj}-sedation-L{level}.set'
+            f = Path(root) / f'{subj}-2010-anest 2010021{level} 135.00{level}.set'  # real names carry a dotted suffix
             ep.export(f, fmt='eeglab', verbose='ERROR')
             rows.append({'file': f.name, 'level': level, 'hitrate': 40 - 5 * level})
     lab = Path(root) / 'labels.csv'
@@ -87,7 +87,7 @@ def test_eeglab_round_trip(tmp_path):
     lab = _fake_dataset(tmp_path, np.random.default_rng(3))
     labels = P.load_labels(tmp_path, lab)
     sets = P.find_sets(tmp_path)
-    assert len(sets) == 8 and all(s.stem in labels for s in sets)
+    assert len(sets) == 8 and all(P.set_key(s) in labels for s in sets)
     x, sf, pos = P.load_epochs(sets[0])
     assert x.shape == (4, 32, 2500) and sf == 250.0 and pos.shape == (32, 3)
 
@@ -105,3 +105,15 @@ def test_end_to_end(tmp_path):
     # the fake 'sedation' is extra slow power, so the spectral proxy must track depth
     assert s['per_metric']['SpecEnt_mean']['rho_depth_real'] < -0.3
     assert 'loso_balanced_accuracy_pct' in s['audit']
+
+
+def test_datainfo_cell_array_keys_keep_dotted_suffix(tmp_path):
+    from scipy.io import savemat
+    cell = np.empty((2, 5), dtype=object)
+    cell[0] = ['02-2010-anest 20100210 135.003', 1, 0, 903, 40]
+    cell[1] = ['02-2010-anest 20100210 135.006', 2, 204, 675, 39]
+    savemat(tmp_path / 'datainfo.mat', {'datainfo': cell})
+    lab = P.load_labels(tmp_path)
+    assert lab['02-2010-anest 20100210 135.003'] == {'level': 1, 'conc': 0.0, 'hitrate': 40.0}
+    assert lab['02-2010-anest 20100210 135.006']['level'] == 2
+    assert P.set_key(Path('x/02-2010-anest 20100210 135.003.set')) == '02-2010-anest 20100210 135.003'
