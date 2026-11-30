@@ -1,12 +1,12 @@
 Last Updated: 2026-11-30
-Last Recorded: wo-20261129-e1d2685e — Propofol scoring on G7, files 32-48
+Last Recorded: wo-20261129-2abdf919 — Propofol scoring on G7, files 48-64
 
 ---
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-11-30T09:45:15.782Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-11-30T10:49:24.447Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** hirm (HIRM, research)
 
@@ -18,7 +18,7 @@ Nothing.
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
-| `wo-20261129-2abdf919` | hirm | dispatched | Propofol scoring on G7, files 48-64 | 2026-11-30 |
+| `wo-20261130-ff23370c` | hirm | dispatched | Propofol surrogate test and audit: results, write-up, STATUS and BACKLOG | 2026-11-30 |
 | `wo-20261129-8e45af12` | hirm | dispatched | Propofol scoring on G7, files 16-32 | 2026-11-30 |
 | `wo-20261129-cfeec1ae` | hirm | landed | Rerun propofol scoring on G7 after pymatreader install; commit summary | 2026-11-30 |
 | `wo-20261129-889415b7` | hirm | drafted | Propofol scoring on G7, files 64-80 | 2026-11-29 |
@@ -36,6 +36,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-11-30 `wo-20261129-2abdf919` **Propofol scoring on G7, files 48-64** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#27](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/27), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#29](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/29) · merged, checks green
 - 2026-11-30 `wo-20261129-e1d2685e` **Propofol scoring on G7, files 32-48** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#18](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/18), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#26](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/26) · merged, checks green
 - 2026-11-30 `wo-20261129-0ce7015f` **Propofol scoring on G7, files 0-16** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#22](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/22) · merged, checks green
 - 2026-11-30 `wo-20261130-718bce5c` **Propofol scoring: optional thread cap for parallel fleet jobs** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#21](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/21) · merged, checks green
@@ -46,7 +47,7 @@ None.
 - 2026-11-29 `wo-20261129-4c44a424` **Run phase-randomization control on real Sleep-EDF data** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#5](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/5) · merged, checks green
 - 2026-11-28 `wo-20261128-70d7e4ae` **Prototype for a pitch: Test whether your Phi proxy just measures signal power** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#2](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/2), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#3](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/3) · merged, checks none (no CI on this repo)
 
-<!-- work-orders:recorded wo-20261128-70d7e4ae wo-20261129-04b97fa3 wo-20261129-06d1ae14 wo-20261129-0ce7015f wo-20261129-4c44a424 wo-20261129-a350a010 wo-20261129-c24e6a7a wo-20261129-e1d2685e wo-20261130-718bce5c -->
+<!-- work-orders:recorded wo-20261128-70d7e4ae wo-20261129-04b97fa3 wo-20261129-06d1ae14 wo-20261129-0ce7015f wo-20261129-2abdf919 wo-20261129-4c44a424 wo-20261129-a350a010 wo-20261129-c24e6a7a wo-20261129-e1d2685e wo-20261130-718bce5c -->
 <!-- work-orders:end -->
 
 ## ARCHITECTURAL RECKONING — Added 2026-05-31, UPDATED 2026-07-07
