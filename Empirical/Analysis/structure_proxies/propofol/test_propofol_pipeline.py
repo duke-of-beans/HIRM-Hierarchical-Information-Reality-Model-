@@ -105,6 +105,12 @@ def test_end_to_end(tmp_path):
     # the fake 'sedation' is extra slow power, so the spectral proxy must track depth
     assert s['per_metric']['SpecEnt_mean']['rho_depth_real'] < -0.3
     assert 'loso_balanced_accuracy_pct' in s['audit']
+    subprocess.run([sys.executable, str(HERE / 'explore_propofol.py'), '--input', str(out), '--out', str(summ),
+                    '--near-miss', 'GC_regional'], check=True, capture_output=True)
+    w = json.loads((summ / 'propofol_within_person.json').read_text())
+    assert w['n_participants'] == 2 and w['per_metric']['SpecEnt_mean']['within_rho_depth_real'] < -0.3
+    assert 'LZC+GC_regional' in w['near_miss_audit']['GC_regional']['loso_balanced_accuracy_pct']
+    assert sum(w['responsiveness_split']['n'].values()) == 2
 
 
 def test_datainfo_cell_array_keys_keep_dotted_suffix(tmp_path):
