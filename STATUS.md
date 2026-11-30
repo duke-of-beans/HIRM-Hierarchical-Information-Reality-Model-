@@ -105,12 +105,12 @@ Three interpretations:
 - Nonlinear measures (time-reversal asymmetry, wSMI, symbolic TE, surrogate-normalised LZC) collapse on surrogates but separate stages weakly (|rho| ≤ 0.29) with two EEG channels.
 - Multiplicative vs additive flips with normalisation (min-max: add wins by 2.5 pts; rank: mult wins by 0.7), for the original Phi×D×R too. Sleep-EDF does not separate the two forms.
 
-**Propofol sedation, 91 channels** (`Empirical/Results/Structure_Proxies/propofol/README.md`, 73 of 80 recordings, 19 people, 2026-11-30, wo-20261130-ff23370c):
-- Nothing passes the same rule. Single-channel LZC and spectral entropy rise with sedation (rho 0.28) but keep 95–99% on surrogates: power again.
-- Regional Granger coupling is again the nearest miss (rho 0.23, keeps 51% on independent surrogates) and again rises as consciousness falls.
-- The 91-channel integration measures (wSMI over 3,388 distant pairs, spatiotemporal LZ) track depth weakly (|rho| ≤ 0.25) and no better than on surrogates.
+**Propofol sedation, 91 channels** (`Empirical/Results/Structure_Proxies/propofol/README.md`, all 80 recordings, 20 people, 2026-11-30, wo-20261130-ff23370c, wo-20261130-d37cde74):
+- Nothing passes the same rule. Single-channel LZC and spectral entropy rise with sedation (rho 0.22) but keep 94–100% on surrogates: power again.
+- Regional Granger coupling is again the nearest miss (rho 0.28, keeps 51% on independent surrogates and 65% on IAAFT) and again rises as consciousness falls.
+- The 91-channel integration measures (wSMI over 3,388 distant pairs, spatiotemporal LZ) track depth weakly (|rho| ≤ 0.27) and keep 95% or more of it on surrogates.
 - Multiplicative vs additive ties within 1 point. Mild-to-moderate sedation only; no loss of consciousness in this data.
-- Exploratory lead: in the 7 of 18 people who stopped responding at moderate sedation, spatiotemporal LZ drops (within-person rho −0.26) and keeps only 9–13% on surrogates. Post hoc and small; test it on data with true loss of consciousness.
+- Exploratory lead: in the 7 of 20 people who stopped responding at moderate sedation, spatiotemporal LZ drops (within-person rho −0.26) and keeps only 9–13% on surrogates. Post hoc and small; test it on data with true loss of consciousness.
 
 **Current read:** with available proxies the manifold has one power/complexity axis plus a linear-coupling axis that runs opposite to consciousness, on both sleep and sedation. R adds nothing. Resting-state integration measures did not show up with 91 channels. The form test needs data with true loss of consciousness (propofol LOC, high-density).
 
