@@ -104,7 +104,14 @@ Three interpretations:
 - Nonlinear measures (time-reversal asymmetry, wSMI, symbolic TE, surrogate-normalised LZC) collapse on surrogates but separate stages weakly (|rho| ≤ 0.29) with two EEG channels.
 - Multiplicative vs additive flips with normalisation (min-max: add wins by 2.5 pts; rank: mult wins by 0.7), for the original Phi×D×R too. Sleep-EDF does not separate the two forms.
 
-**Current read:** with available proxies the manifold is 2-D (power/complexity + coupling), R adds nothing, and the form test needs richer data (high-density, propofol LOC).
+**Propofol sedation, 91 channels** (`Empirical/Results/Structure_Proxies/propofol/README.md`, 73 of 80 recordings, 19 people, 2026-11-30, wo-20261130-ff23370c):
+- Nothing passes the same rule. Single-channel LZC and spectral entropy rise with sedation (rho 0.28) but keep 95–99% on surrogates: power again.
+- Regional Granger coupling is again the nearest miss (rho 0.23, keeps 51% on independent surrogates) and again rises as consciousness falls.
+- The 91-channel integration measures (wSMI over 3,388 distant pairs, spatiotemporal LZ) track depth weakly (|rho| ≤ 0.25) and no better than on surrogates.
+- Multiplicative vs additive ties within 1 point. Mild-to-moderate sedation only; no loss of consciousness in this data.
+- Exploratory lead: in the 7 of 18 people who stopped responding at moderate sedation, spatiotemporal LZ drops (within-person rho −0.26) and keeps only 9–13% on surrogates. Post hoc and small; test it on data with true loss of consciousness.
+
+**Current read:** with available proxies the manifold has one power/complexity axis plus a linear-coupling axis that runs opposite to consciousness, on both sleep and sedation. R adds nothing. Resting-state integration measures did not show up with 91 channels. The form test needs data with true loss of consciousness (propofol LOC, high-density).
 
 ### What HIRM v2 Looks Like
 
@@ -119,7 +126,7 @@ See: `Empirical/Results/MC_Additive_Audit/ADDITIVE_AUDIT_REPORT.md`
 - Better R measure OR decision to drop R. Permutation entropy and recurrence determinism are ruled out (they read power, r ≥ 0.87 with Phi — 2026-11-29); cross-channel coupling needs more than two EEG channels
 - Φ–D decorrelation: need to determine if these are genuinely different constructs or proxy artifacts
 - Deep sedation EEG data (propofol with actual LOC) for cliff-vs-slope test
-- Cambridge 91-channel high-density dataset for richer manifold estimation
+- ~~Cambridge 91-channel high-density dataset for richer manifold estimation~~ done 2026-11-30: no structure proxy passes; see Empirical/Results/Structure_Proxies/propofol/README.md
 
 ### Papers Affected
 - HIRM main paper: major revision (reframe as MC application, cite Papers 1-4, update exponents)
