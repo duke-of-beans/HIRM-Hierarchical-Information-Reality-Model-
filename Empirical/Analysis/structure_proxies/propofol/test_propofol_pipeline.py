@@ -105,6 +105,12 @@ def test_end_to_end(tmp_path):
     # the fake 'sedation' is extra slow power, so the spectral proxy must track depth
     assert s['per_metric']['SpecEnt_mean']['rho_depth_real'] < -0.3
     assert 'loso_balanced_accuracy_pct' in s['audit']
+    subprocess.run([sys.executable, str(HERE / 'explore_propofol.py'), '--input', str(out), '--out', str(summ),
+                    '--near-miss', 'GC_regional'], check=True, capture_output=True)
+    w = json.loads((summ / 'propofol_within_person.json').read_text())
+    assert w['n_participants'] == 2 and w['per_metric']['SpecEnt_mean']['within_rho_depth_real'] < -0.3
+    assert 'LZC+GC_regional' in w['near_miss_audit']['GC_regional']['loso_balanced_accuracy_pct']
+    assert sum(w['responsiveness_split']['n'].values()) == 2
 
 
 def test_datainfo_cell_array_keys_keep_dotted_suffix(tmp_path):
@@ -117,3 +123,14 @@ def test_datainfo_cell_array_keys_keep_dotted_suffix(tmp_path):
     assert lab['02-2010-anest 20100210 135.003'] == {'level': 1, 'conc': 0.0, 'hitrate': 40.0}
     assert lab['02-2010-anest 20100210 135.006']['level'] == 2
     assert P.set_key(Path('x/02-2010-anest 20100210 135.003.set')) == '02-2010-anest 20100210 135.003'
+
+
+def test_threads_flag_sets_env_and_strips_argv(monkeypatch):
+    import os
+    import _venv
+    monkeypatch.setattr(sys, 'argv', ['run_propofol.py', '--threads', '2', '--data', 'x'])
+    for k in _venv.THREAD_VARS:
+        monkeypatch.delenv(k, raising=False)
+    assert _venv.threads_from_argv() == 2
+    assert sys.argv == ['run_propofol.py', '--data', 'x']
+    assert all(os.environ[k] == '2' for k in _venv.THREAD_VARS)
