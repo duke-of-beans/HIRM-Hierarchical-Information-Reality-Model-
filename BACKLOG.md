@@ -27,8 +27,8 @@
 - [ ] RC-03: Information geometry axis discovery — Fisher metric on EEG data
 - [ ] RC-04: Reinterpret C_critical as geometric property of manifold
 - [ ] RC-05: Reframe 22 predictions — which survive without R?
-- [x] Cambridge 91-channel dataset: surrogate test and audit run 2026-11-30 on 73 of 80 recordings (Empirical/Results/Structure_Proxies/propofol/README.md). No measure passes; regional Granger is the nearest miss and rises with sedation; wSMI and spatiotemporal LZ read spectrum. Fold in the last 7 recordings when G7 scores them
-- [ ] Test the non-responder signature (spatiotemporal LZ drop that vanishes on surrogates, 7 of 18 propofol participants) on a dataset with true loss of consciousness; prespecify the split and the 0.30 bar
+- [x] Cambridge 91-channel dataset: surrogate test and audit run 2026-11-30 on all 80 recordings (Empirical/Results/Structure_Proxies/propofol/README.md). No measure passes; regional Granger is the nearest miss and rises with sedation; wSMI and spatiotemporal LZ read spectrum
+- [ ] Test the non-responder signature (spatiotemporal LZ drop that vanishes on surrogates, 7 of 20 propofol participants) on a dataset with true loss of consciousness; prespecify the split and the 0.30 bar
 - [ ] Integration axis: stimulus-evoked measures (PCI-style perturbational complexity) instead of resting-state coupling, since resting wSMI / Granger do not give a consciousness-rising axis on sleep or sedation
 - [ ] Deep sedation EEG data (propofol) for cliff-vs-slope test
 
