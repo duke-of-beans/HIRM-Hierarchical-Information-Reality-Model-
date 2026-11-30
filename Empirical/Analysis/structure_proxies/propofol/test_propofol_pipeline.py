@@ -117,3 +117,14 @@ def test_datainfo_cell_array_keys_keep_dotted_suffix(tmp_path):
     assert lab['02-2010-anest 20100210 135.003'] == {'level': 1, 'conc': 0.0, 'hitrate': 40.0}
     assert lab['02-2010-anest 20100210 135.006']['level'] == 2
     assert P.set_key(Path('x/02-2010-anest 20100210 135.003.set')) == '02-2010-anest 20100210 135.003'
+
+
+def test_threads_flag_sets_env_and_strips_argv(monkeypatch):
+    import os
+    import _venv
+    monkeypatch.setattr(sys, 'argv', ['run_propofol.py', '--threads', '2', '--data', 'x'])
+    for k in _venv.THREAD_VARS:
+        monkeypatch.delenv(k, raising=False)
+    assert _venv.threads_from_argv() == 2
+    assert sys.argv == ['run_propofol.py', '--data', 'x']
+    assert all(os.environ[k] == '2' for k in _venv.THREAD_VARS)
