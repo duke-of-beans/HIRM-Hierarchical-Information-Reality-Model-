@@ -5,7 +5,7 @@ scored real and on ft_ind, ft_mv and iaaft surrogates (see candidates.py).
 Writes one CSV per file with the multichannel.score_epoch columns plus
 participant, level, hitrate, epoch, kind.
 
-    python run_propofol.py --data /path/to/unzipped --out /tmp/propofol_runs [--venv DIR]
+    python run_propofol.py --data /path/to/unzipped --out /tmp/propofol_runs [--venv DIR] [--threads N]
 """
 import argparse, csv, re, sys, time
 from multiprocessing import Pool
@@ -15,6 +15,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import _venv  # noqa: E402
 _venv.activate_from_argv()  # optional --venv DIR, before numpy/scipy/mne load
+_venv.threads_from_argv()  # optional --threads N, before numpy loads
 import numpy as np  # noqa: E402
 
 sys.path.insert(1, str(HERE.parent))
