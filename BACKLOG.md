@@ -13,6 +13,7 @@
 - [x] Surrogate-test 9 structure-sensitive candidates (PE, WPE, MSE, RQA DET, LZC_norm, TREV, wSMI, STE, Granger) — only Granger coupling passes — 2026-11-29
 - [x] Re-run additive audit with the passing candidate (Granger) — 2-D manifold (power + coupling); mult vs add flips with normalisation — 2026-11-29
 - [x] Investigate Φ–D correlation: both read the power spectrum (phase randomization, PR #5) — proxy entanglement, not evidence of a 1-D manifold — 2026-11-29
+- [x] Exponent stability across subjects (per-subject fit + leave-one-subject-out, Sleep-EDF): best fit is Phi alone in 9 of 9 subjects; R and D exponents 0 everywhere (D^0.2 was a grid-edge artifact). See docs/next-steps/2026-12-01-hirm.md — 2026-12-01
 - [ ] Decide R: drop it, or rebuild it as a cross-channel measure once ≥ 20-channel data is in hand
 - [ ] Decide what Granger's direction means for HIRM (coupling rises in deep sleep): reframe the integration axis as integration–differentiation balance, or treat coupling as its own axis
 - [ ] Add normalisation sensitivity (min-max vs rank flips mult/add) to the MC Paper 4 audit report in the multiplicative-composition repo
