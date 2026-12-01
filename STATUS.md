@@ -86,6 +86,8 @@ Form-dependent predictions (zero-collapse, phase transitions, cliff degradation)
 R-dependent predictions: NEED REVISION (R as measured does nothing).
 Multiplicative beats additive in binary classification: 82.9% vs 80.1%.
 
+**Exponent stability across subjects — 2026-12-01:** per-subject grid fit and leave-one-subject-out on Sleep-EDF (`Empirical/Analysis/exponent_stability.js`). Best fit is Φ alone in 9 of 9 subjects for both R columns; R and D exponents are 0 everywhere once the grid allows D < 0.2 (the earlier D^0.2 sat on the grid edge). Keeping D costs at most 0.005 rho. Stable across subjects, but the proxies read power (PR #5), so this is stability of the proxies. Details: `docs/next-steps/2026-12-01-hirm.md`.
+
 ### Additional Finding: Φ–D Correlation
 
 Φ ↔ D correlation = 0.822. This means the two "useful" dimensions are themselves measuring nearly the same thing. With current proxies, the consciousness manifold is approximately 1-dimensional (Φ alone achieves ρ = 0.807, matching any combination).
