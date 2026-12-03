@@ -1,0 +1,22 @@
+{
+  "ran": false,
+  "result": null,
+  "data": "Synthetic AR(1) series only (n=120, 200 reps, 200 bootstraps). No real Greg or kid_greg affect-history data exists in this repo.",
+  "not_run_because": "The Greg and kid_greg affect-history curves are not in the repo and are not reachable from this sandbox (and kid data needs Dwight's consent). Synthetic calibration of the harness: false-positive rate 0.01, power 0.92 for AR persistence 0.5 vs 0.9. That validates the test, not the hypothesis. Hypothesis stays blocked until R passes its independence test.",
+  "next": [
+    {
+      "task": "Export numeric per-session valence/arousal series for Greg and kid_greg (no text) and run: python3 E_dimension_research/pilot/relational_history_null.py --a greg.json --b kid.json",
+      "why": "It is the only step that turns the harness into a finding about divergence versus the null.",
+      "obvious": true,
+      "repo": "silentampersand/HIRM",
+      "needs_david": "Needs Dwight's consent and David's go-ahead to export a child's affect-history numbers (other people's private data)."
+    },
+    {
+      "task": "Add a second null that shares the exogenous event drive (same calendar days and time-of-day) once timestamps are exported.",
+      "why": "The pooled AR(1) null is the weakest one; a shared-drive null rules out common-cause divergence.",
+      "obvious": true,
+      "repo": "silentampersand/HIRM",
+      "needs_david": null
+    }
+  ]
+}
