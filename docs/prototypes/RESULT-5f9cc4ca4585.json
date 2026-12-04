@@ -1,0 +1,22 @@
+{
+  "ran": true,
+  "result": "arXiv:2611.38605 (EVER, EEG-video emotion recognition) uses two public datasets: MDMER (73 participants, 18 EEG channels, 2.3K paired EEG-video samples) and Emognition (37 participants, 4 EEG channels, 404 paired samples). Both clear the HIRM additive audit's channel floor (>=3), but neither has a consciousness-level label -- both record fully awake participants with only valence/arousal/dominance/motivation self-reports, so neither can rerun the Phi/D additive audit, which needs an ordinal conscious-vs-not ground truth like Sleep-EDF's sleep stage.",
+  "data": "arXiv:2611.38605 full text (abstract, methods, section 4.1.1 dataset description, and Appendix Table A14 channel-to-region mapping), cross-checked against the repo's Phi/D audit input contract in Empirical/Analysis/sleep_edf_validation.py and Empirical/Analysis/mc_additive_audit.js",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Search for an EEG dataset that pairs multi-channel recordings with a genuine consciousness-level axis (anaesthesia depth, disorders-of-consciousness scale, or sleep stage) rather than emotion labels",
+      "why": "MDMER and Emognition both have enough channels for the audit but neither has the one label the audit actually needs, so this is still the unmet requirement for a second replication dataset",
+      "obvious": true,
+      "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-",
+      "needs_david": null
+    },
+    {
+      "task": "Confirm MDMER's and Emognition's exact access terms (license, registration, EULA) directly from their Scientific Data Availability sections",
+      "why": "The EVER paper does not state the license text and both datasets bundle identifiable facial video, so terms are unconfirmed here",
+      "obvious": false,
+      "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-",
+      "needs_david": "Registering for or agreeing to either dataset's terms would need to be done under David's own identity."
+    }
+  ]
+}
