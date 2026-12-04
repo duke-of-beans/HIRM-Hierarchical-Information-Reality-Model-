@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "On the real 94,182-epoch Sleep-EDF batch (9 subjects, 17 recordings), the Fisher-style distance between per-stage Gaussian fits tracks the hypothesized W/N1/N2/N3/REM chain order better in (Phi, D_eff) jointly than in Phi alone: Spearman rho = 0.286 (2-D) vs 0.051 (1-D, matching the exact closed-form Fisher-Rao distance for univariate normals), but neither is statistically significant (p = 0.42 and p = 0.89, n = 10 stage pairs). The low Phi-alone rho traces to REM: mean Phi (W=23.1, N1=18.0, N2=14.4, N3=8.5, REM=15.8) drops monotonically through N3 but REM sits between N1 and N2, not past N3 as the requested chain order implies, which is physiologically expected (REM EEG is activated, closer to light sleep) but backwards for that specific ordering.",
+  "data": "Empirical/Results/Sleep_EDF_Batch/S*.csv in the HIRM repo: 94,182 scored epochs (9 subjects, 17 recordings) with precomputed Phi and D_eff per epoch, same source used by the repo's 2026-12-01 exponent-stability audit.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Re-run Empirical/Analysis/fisher_stage_distance.py with the chain order the repo's own prior audit uses (W > REM > N1 > N2 > N3 > N4) instead of (W, N1, N2, N3, REM), and compare the rhos.",
+      "why": "The current REM placement contradicts its own Phi value and may be suppressing the Phi-alone rho for a reason that has nothing to do with whether (Phi,D) is a better space.",
+      "obvious": true,
+      "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-",
+      "needs_david": null
+    },
+    {
+      "task": "Replace the Gaussian KL in fisher_stage_distance.py with a KDE-based KL estimate per stage.",
+      "why": "W alone has 65,130 epochs and is very unlikely to be unimodal-Gaussian, so the parametric fit may be distorting both distances.",
+      "obvious": false,
+      "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-",
+      "needs_david": null
+    },
+    {
+      "task": "Extend the (Phi, D) pair to the full (Phi, R, D) triple once the R proxy decision in BACKLOG.md (drop vs rebuild) lands.",
+      "why": "Tests whether a third axis moves the stage-order rho further than D alone did, which is the next natural step for RC-03's Fisher-metric axis-discovery goal.",
+      "obvious": false,
+      "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-",
+      "needs_david": null
+    }
+  ]
+}
