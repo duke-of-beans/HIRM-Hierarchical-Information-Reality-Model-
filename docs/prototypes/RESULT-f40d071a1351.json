@@ -1,0 +1,29 @@
+{
+ "ran": true,
+ "result": "On Sleep-EDF subject SC4001 (1,116 stratified epochs), permutation entropy correlates 0.899 (Pearson) / 0.907 (Spearman) with Phi and 0.730 with D_eff; recurrence determinism correlates -0.922 / -0.946 with Phi and -0.743 with D_eff. Both are far above the 0.5 independence bar against Phi, so neither looks independent enough for a full re-audit; this matches the repo's existing 9-subject result (PE r=0.87, RQA_DET r=-0.93 vs Phi), where Granger causality was the only candidate that passed.",
+ "data": "Sleep-EDF subject SC4001 (SC4001E0-PSG.edf EEG + SC4001EC-Hypnogram.edf), 1,116 of 5,299 30s epochs (stratified sample, up to 200 per sleep stage), joined to canonical batch Phi/D_eff from Empirical/Results/Sleep_EDF_Batch/S000_R1.csv",
+ "not_run_because": null,
+ "next": [
+  {
+   "task": "Do not spend a full ~94K-epoch audit on PE or RQA_DET as R replacements.",
+   "why": "Both correlate above 0.9 with Phi on this subject, so a full audit would likely just show a second copy of Phi, as the existing 9-subject run already found.",
+   "obvious": true,
+   "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-",
+   "needs_david": null
+  },
+  {
+   "task": "Use Granger causality (GC) as the R replacement instead, via the already-wired audit_with_candidates.py --candidates GC.",
+   "why": "GC is the one candidate the repo's existing full audit found uncorrelated enough with Phi (r=-0.52) and that survives surrogate testing.",
+   "obvious": true,
+   "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-",
+   "needs_david": null
+  },
+  {
+   "task": "Generalize single_subject_proxy_check.py to loop over candidates.py's full SINGLE/PAIR registries instead of hard-coding PE and RQA_DET.",
+   "why": "The next candidate idea would otherwise require editing the script instead of passing a flag.",
+   "obvious": false,
+   "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-",
+   "needs_david": null
+  }
+ ]
+}
