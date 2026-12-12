@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "Best candidate is the PhysioNet 'EEG under GABAergic anesthesia' release (physionet.org/content/eeg-gaba-anesthesia/, MGH, Nature Health doi 10.1038/s44360-026-00096-z): its healthy-volunteer propofol arm is 64-channel BrainVision at 5,000 Hz with drug concentration/infusion records (an anaesthesia-depth axis, well above the 3-channel floor), while the surgical propofol/sevoflurane arms are only frontal SedLine monitor (178/250 Hz, few channels) so unusable for geometric Phi. Runner-up is the Univ. of Bath motor-imagery BCI dataset (doi 10.15125/BATH-01632) with CRS-R/WHIM scores per session, but it is bona-fide-researcher access-gated and channel count was not stated in results; no open high-density DoC dataset was confirmed. Not verified here: licence, whether volunteer data carry per-epoch loss-of-responsiveness labels, exact volunteer count (search snippets only, no files downloaded).",
+  "data": "Web search snippets only (2 standard searches: anaesthesia EEG datasets; DoC/CRS-R EEG datasets); no dataset files fetched or analysed.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Fetch the PhysioNet eeg-gaba-anesthesia page and confirm licence, volunteer count, file format and whether propofol concentration or responsiveness labels exist per time point for the 64-channel arm",
+      "why": "This decides whether the dataset can supply the ordinal consciousness axis the Phi/D additive audit needs.",
+      "obvious": true,
+      "repo": "silentampersand/hirm",
+      "needs_david": null
+    },
+    {
+      "task": "Write a loader mirroring Empirical/Analysis/sleep_edf_validation.py that bins the volunteer propofol EEG into awake/sedated/unconscious epochs and feeds mc_additive_audit.js",
+      "why": "Replicates the additive-vs-multiplicative audit on a second, non-sleep consciousness axis.",
+      "obvious": true,
+      "repo": "silentampersand/hirm",
+      "needs_david": null
+    },
+    {
+      "task": "Request access to the Bath CRS-R motor-imagery EEG dataset and check its channel count",
+      "why": "It is the only identified dataset with a clinical disorders-of-consciousness scale, but access is gated.",
+      "obvious": false,
+      "repo": "silentampersand/hirm",
+      "needs_david": "Data access application must be submitted under David's name and institutional credentials."
+    }
+  ]
+}
