@@ -1,0 +1,11 @@
+{
+  "ran": true,
+  "result": "Reordering the chain to W>REM>N1>N2>N3 lifts Phi-alone rho from 0.051 to 0.578 (exact Fisher-Rao 0.051 to 0.623), so the old REM placement was suppressing it. Phi+D_eff rho goes from 0.286 to 0.578, identical to Phi alone, so under the audit order (Phi,D) shows no advantage and the earlier 'joint space wins' finding was an artifact of the order. With only 10 pairs and ties in chain distance these rhos are coarse.",
+  "data": "Empirical/Results/Sleep_EDF_Batch/S*.csv, 94,182 scored epochs (W 65130, N1 3100, N2 15050, N3+N4 5030, REM 5872), 17 recordings; N3/N4 merged",
+  "not_run_because": null,
+  "next": [
+    {"task": "Add bootstrap-over-recordings confidence intervals on rho for both orders and both spaces to check whether 0.578 vs 0.578 and 0.286 vs 0.578 differ beyond noise.", "why": "10 pairs with tied chain distances give a coarse rho with no uncertainty estimate.", "obvious": true, "repo": "silentampersand/HIRM", "needs_david": null},
+    {"task": "Run the same comparison with N3 and N4 kept separate to match the prior audit's six-stage chain exactly.", "why": "The audit order W>REM>N1>N2>N3>N4 has six stages; this run merged N3/N4 to five.", "obvious": true, "repo": "silentampersand/HIRM", "needs_david": null},
+    {"task": "Test a per-recording-normalised Phi and D_eff before fitting Gaussians.", "why": "W is 69% of epochs and between-subject offsets may dominate the stage Gaussians.", "obvious": false, "repo": "silentampersand/HIRM", "needs_david": null}
+  ]
+}

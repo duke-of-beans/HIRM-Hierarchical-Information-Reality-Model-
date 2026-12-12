@@ -63,6 +63,16 @@ def test_pairwise_distances_assigns_correct_chain_distance():
     assert len(pairs) == 10  # C(5, 2)
 
 
+def test_pairwise_distances_respects_custom_order():
+    stats = {s: (float(i), 1.0) for i, s in enumerate(fsd.STAGE_ORDER)}
+    pairs = fsd.pairwise_distances(
+        stats, fsd.kl_gaussian_1d, dim=1, order=["W", "REM", "N1", "N2", "N3"]
+    )
+    assert pairs[("W", "REM")]["chain_dist"] == 1
+    assert pairs[("W", "N3")]["chain_dist"] == 4
+    assert pairs[("N1", "REM")]["chain_dist"] == 1
+
+
 def test_load_epochs_maps_stages_and_drops_unscored(tmp_path):
     path = tmp_path / "S000_R1.csv"
     with open(path, "w", newline="") as fh:

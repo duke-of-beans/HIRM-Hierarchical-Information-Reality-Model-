@@ -138,7 +138,10 @@ def fisher_rao_1d_normal(mu1: float, s1: float, mu2: float, s2: float) -> float:
     return float(np.sqrt(2.0) * np.arccosh(max(arg, 1.0)))
 
 
-def pairwise_distances(stats: dict[str, tuple], kl_fn, dim: int) -> dict[tuple[str, str], dict]:
+def pairwise_distances(
+    stats: dict[str, tuple], kl_fn, dim: int, order: list[str] = STAGE_ORDER
+) -> dict[tuple[str, str], dict]:
+    position = {name: i for i, name in enumerate(order)}
     out = {}
     for a, b in itertools.combinations(STAGE_ORDER, 2):
         pa, pb = stats[a], stats[b]
@@ -150,7 +153,7 @@ def pairwise_distances(stats: dict[str, tuple], kl_fn, dim: int) -> dict[tuple[s
             "kl_ba": kl_ba,
             "jeffreys": jeffreys,
             "fisher_style": float(np.sqrt(max(jeffreys, 0.0))),
-            "chain_dist": abs(STAGE_POSITION[a] - STAGE_POSITION[b]),
+            "chain_dist": abs(position[a] - position[b]),
         }
     return out
 
@@ -162,7 +165,8 @@ def spearman_vs_chain(pairs: dict[tuple[str, str], dict], key: str) -> tuple[flo
     return float(rho), float(p)
 
 
-def run(pattern: str) -> dict:
+def run(pattern: str, order: list[str] = STAGE_ORDER) -> dict:
+    assert sorted(order) == sorted(STAGE_ORDER), f"order must permute {STAGE_ORDER}"
     epochs = load_epochs(pattern)
     counts = {s: epochs[s]["n"] for s in STAGE_ORDER}
 
@@ -172,8 +176,8 @@ def run(pattern: str) -> dict:
         for s in STAGE_ORDER
     }
 
-    pairs_1d = pairwise_distances(stats_1d, kl_gaussian_1d, dim=1)
-    pairs_2d = pairwise_distances(stats_2d, kl_gaussian_nd, dim=2)
+    pairs_1d = pairwise_distances(stats_1d, kl_gaussian_1d, dim=1, order=order)
+    pairs_2d = pairwise_distances(stats_2d, kl_gaussian_nd, dim=2, order=order)
 
     # Exact 1-D Fisher-Rao distance, reported as a cross-check on sqrt(Jeffreys).
     for (a, b), v in pairs_1d.items():
@@ -186,7 +190,7 @@ def run(pattern: str) -> dict:
     return {
         "n_epochs_total": sum(counts.values()),
         "n_epochs_by_stage": counts,
-        "stage_order": STAGE_ORDER,
+        "stage_order": list(order),
         "gaussian_params_phi_only": {
             s: {"mu": mu, "sigma": sigma} for s, (mu, sigma) in stats_1d.items()
         },
@@ -220,9 +224,14 @@ def main() -> None:
         "--out",
         default=str(here / ".." / "Results" / "Fisher_Stage_Distance" / "stage_distance.json"),
     )
+    parser.add_argument(
+        "--order",
+        default=",".join(STAGE_ORDER),
+        help="comma-separated chain order; audit order (N3/N4 merged): W,REM,N1,N2,N3",
+    )
     args = parser.parse_args()
 
-    result = run(args.glob)
+    result = run(args.glob, args.order.split(","))
 
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
