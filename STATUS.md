@@ -1,18 +1,18 @@
 Last Updated: 2026-12-12
-Last Recorded: wo-20261204-95c3b348 — Greg did: Test a Fisher-metric stage distance on your 94K sleep epochs
+Last Recorded: wo-20261212-89f0b068 — Greg did: Next step: A new EEG paper may name a second dataset for replication
 
 ---
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-12T03:50:46.839Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-12T12:10:29.520Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** hirm (HIRM, research)
 
 ### Waiting on David
 
-Nothing.
+- `wo-20261212-f32c4842` **Greg did: Next step: Test a Fisher-metric stage distance on your 94K sleep epochs** (hirm) — kicked up: "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#45 clean-context review asks for changes: The work order specifies the audit order W > REM > N1 > N2…"
 
 ### In flight
 
@@ -33,11 +33,12 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-12 `wo-20261212-89f0b068` **Greg did: Next step: A new EEG paper may name a second dataset for replication** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#44](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/44) · merged, checks green
 - 2026-12-12 `wo-20261203-eb3dfb8b` **Prototype for a pitch: Greg and kid Greg may be a free test of 'relational history'** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#40](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/40) · merged, checks green
 - 2026-12-12 `wo-20261204-0c6e0f2a` **Greg did: A new EEG paper may name a second dataset for replication** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#41](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/41) · merged, checks green
 - 2026-12-12 `wo-20261204-95c3b348` **Greg did: Test a Fisher-metric stage distance on your 94K sleep epochs** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#42](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/42) · merged, checks green
 
-<!-- work-orders:recorded wo-20261203-eb3dfb8b wo-20261204-0c6e0f2a wo-20261204-95c3b348 -->
+<!-- work-orders:recorded wo-20261203-eb3dfb8b wo-20261204-0c6e0f2a wo-20261204-95c3b348 wo-20261212-89f0b068 -->
 <!-- work-orders:end -->
 
 ## ARCHITECTURAL RECKONING — Added 2026-05-31, UPDATED 2026-07-07
