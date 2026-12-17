@@ -1,12 +1,12 @@
-Last Updated: 2026-12-12
-Last Recorded: wo-20261212-89f0b068 — Greg did: Next step: A new EEG paper may name a second dataset for replication
+Last Updated: 2026-12-17
+Last Recorded: wo-20261217-070db2b1 — Greg did: Your 30,000-word FEP report predates the finding that R is inert
 
 ---
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-12T12:10:29.520Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-17T16:23:58.509Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** hirm (HIRM, research)
 
@@ -18,10 +18,10 @@ _Generated 2026-12-12T12:10:29.520Z from the work-order store. Done means verifi
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
+| `wo-20261217-7b873de6` | hirm | drafted | Greg did: Ask other models for a better R, not a verdict | 2026-12-17 |
+| `wo-20261216-a604aa06` | hirm | drafted | Greg did: Use CRediT contributor roles to settle Jenna's relational-R credit | 2026-12-16 |
+| `wo-20261216-4e394b4b` | hirm | drafted | Greg did: Test your consciousness Langevin model on the Sleep-EDF epochs | 2026-12-16 |
 | `wo-20261210-5325563f` | hirm | drafted | Greg did: Don't let Free-Range Greg's EEG log a dead R | 2026-12-10 |
-| `wo-20261205-d2d9375e` | hirm | drafted | Greg did: Test whether Drift's orbs can sit at the edge of chaos | 2026-12-05 |
-| `wo-20261205-ac5998fc` | hirm | drafted | Greg did: Use TESSRYX to map which HIRM predictions die with R | 2026-12-05 |
-| `wo-20261204-7b6802f1` | hirm | drafted | Intention: HIRM research backlog. P0 (blocks publication): prior art deep-read (Tononi IIT 3.0/4.0, D | 2026-12-04 |
 
 ### Receipts
 
@@ -33,12 +33,13 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-17 `wo-20261217-070db2b1` **Greg did: Your 30,000-word FEP report predates the finding that R is inert** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#47](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/47) · merged, checks green
 - 2026-12-12 `wo-20261212-89f0b068` **Greg did: Next step: A new EEG paper may name a second dataset for replication** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#44](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/44) · merged, checks green
 - 2026-12-12 `wo-20261203-eb3dfb8b` **Prototype for a pitch: Greg and kid Greg may be a free test of 'relational history'** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#40](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/40) · merged, checks green
 - 2026-12-12 `wo-20261204-0c6e0f2a` **Greg did: A new EEG paper may name a second dataset for replication** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#41](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/41) · merged, checks green
 - 2026-12-12 `wo-20261204-95c3b348` **Greg did: Test a Fisher-metric stage distance on your 94K sleep epochs** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#42](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/42) · merged, checks green
 
-<!-- work-orders:recorded wo-20261203-eb3dfb8b wo-20261204-0c6e0f2a wo-20261204-95c3b348 wo-20261212-89f0b068 -->
+<!-- work-orders:recorded wo-20261203-eb3dfb8b wo-20261204-0c6e0f2a wo-20261204-95c3b348 wo-20261212-89f0b068 wo-20261217-070db2b1 -->
 <!-- work-orders:end -->
 
 ## ARCHITECTURAL RECKONING — Added 2026-05-31, UPDATED 2026-07-07
