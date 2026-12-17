@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "The only FEP x HIRM report in this repo is Theory/Extensions/FEP_HIRM_Integration_Complete_Report.md, 5,980 words dated 2025-01-25; the described 30k-word October report is absent. Of its lines, 117 lean on R/self-reference/precision, and it has 52 numbered citations; against the Sleep-EDF additive audit (94,182 epochs) R is inert (Cohen's d=-0.020, R alone rho=0.226, optimal R exponent 0, R CV=2.20%) while Phi alone reaches rho=0.807, so every R-specific threshold and prediction (R_critical, C_critical as self-model precision, Predictions 3/5/6/7) is unsupported. Offline citation triage found one hard title/usage contradiction (Nourski 2018 cited for propofol/hierarchy but titled on superior temporal gyrus) and a '100+ papers' header against 52 listed; arXiv/Crossref lookups were blocked for lack of network.",
+  "data": "Theory/Extensions/FEP_HIRM_Integration_Complete_Report.md (5,980 words) cross-referenced with Empirical/Results/MC_Additive_Audit/ADDITIVE_AUDIT_REPORT.md (Sleep-EDF, 9 subjects, 17 recordings, 94,182 epochs); parser in docs/prototypes/fep_r_audit/audit.js, tested by audit.test.js.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Run the 52-entry citation table through the arXiv and Crossref APIs and replace each 'Unverified' with match/mismatch.",
+      "why": "Existence and author/year checking is the half of the order that needs the network this sandbox denies.",
+      "obvious": true,
+      "repo": "silentampersand/HIRM",
+      "needs_david": null
+    },
+    {
+      "task": "Copy the true 30k-word October report from D:\\Projects\\HIRM into the repo and rerun: node docs/prototypes/fep_r_audit/audit.js",
+      "why": "Table 1 is only complete for the 6k January report found here, not the October text David meant to audit.",
+      "obvious": true,
+      "repo": "silentampersand/HIRM",
+      "needs_david": null
+    },
+    {
+      "task": "Fix the Nourski 2018 usage at report L434 and reconcile the '100+ papers' header with the 52 listed entries.",
+      "why": "These are the concrete defects the audit found and can be corrected without new data.",
+      "obvious": true,
+      "repo": "silentampersand/HIRM",
+      "needs_david": null
+    }
+  ]
+}
