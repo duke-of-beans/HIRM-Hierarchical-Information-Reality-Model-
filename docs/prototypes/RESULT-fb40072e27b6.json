@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "Reran the R-proxy audit on the committed Sleep-EDF batch (17 recordings, 94,203 epochs): R is inert as a state axis (Cohen's d = -0.032 conscious vs unconscious, CV 2.20%, range 0.731-1.000, r(R,Phi) = 0.299, r(R,D) = 0.477) while Phi reaches d = 1.83, so any substrate-swap result read off this R would be noise and a new R is required first. The 2x2 crossover harness is built and calibrated on constructed data, recovering the added history effect on mean (history variance share 0.91 vs substrate 0.087) separately from substrate-driven persistence on lag-1 (substrate share 0.95), but no Limen cross-model conversation exists in the repo, so the swap itself was not run.",
+  "data": "Empirical/Results/Sleep_EDF_Batch (17 CSV recordings, 94,203 epochs, conscious = {W, REM}) for the R audit; constructed 2x2 AR(1) series (240 points x 3 replicates per cell, seed 7) for harness calibration. No Limen cross-model conversation data is present.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Build and validate a replacement R proxy (state separation |d| > 0.5, low correlation with Phi, survives phase-randomised surrogates) and rerun: python3 E_dimension_research/pilot/substrate_swap.py --r-audit Empirical/Results/Sleep_EDF_Batch",
+      "why": "The current R proxy does not separate states, so the swap's R-based measures cannot be interpreted until it is replaced.",
+      "obvious": true,
+      "repo": "silentampersand/HIRM",
+      "needs_david": null
+    },
+    {
+      "task": "Export Limen's numeric pre/post-switch series and run: python3 E_dimension_research/pilot/substrate_swap.py --switch pre.json post.json",
+      "why": "It is the only step that turns the continuity harness into a real pilot of the converse of Prediction 2.",
+      "obvious": true,
+      "repo": "silentampersand/Limen",
+      "needs_david": null
+    },
+    {
+      "task": "Run the full 2x2 crossover (two histories x two substrates) with --design, pre-registering that history survives only if the history variance share exceeds the interaction share.",
+      "why": "A single natural switch confounds history with context length and turn order; the crossover separates them.",
+      "obvious": false,
+      "repo": "silentampersand/HIRM",
+      "needs_david": null
+    }
+  ]
+}
