@@ -1,12 +1,12 @@
 Last Updated: 2026-12-20
-Last Recorded: wo-20261220-946020d8 — Intention: HIRM research backlog. P0 (blocks publication): prior art deep-read (Tononi IIT 3.0/4.0, D
+Last Recorded: wo-20261220-838ce3c4 — Intention: MC Paper 4 additive audit COMPLETE on Sleep-EDF (94K epochs, 9 subjects). R dimension has
 
 ---
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-20T12:01:34.191Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-20T19:19:11.350Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** hirm (HIRM, research)
 
@@ -20,7 +20,7 @@ Nothing.
 |---|---|---|---|---|
 | `wo-20261129-889415b7` | hirm | drafted | Propofol scoring on G7, files 64-80 | 2026-11-29 |
 | `wo-20261129-cfeec1ae` | hirm | landed | Rerun propofol scoring on G7 after pymatreader install; commit summary | 2026-11-30 |
-| `wo-20261220-838ce3c4` | hirm | drafted | Intention: MC Paper 4 additive audit COMPLETE on Sleep-EDF (94K epochs, 9 subjects). R dimension has | 2026-12-20 |
+| `wo-20261220-1c664931` | hirm | drafted | Intention: HIRM research backlog. P0 (blocks publication): prior art deep-read (Tononi IIT 3.0/4.0, D | 2026-12-20 |
 
 ### Receipts
 
@@ -32,6 +32,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-20 `wo-20261220-838ce3c4` **Intention: MC Paper 4 additive audit COMPLETE on Sleep-EDF (94K epochs, 9 subjects). R dimension has** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#53](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/53) · merged, checks green
 - 2026-12-20 `wo-20261220-946020d8` **Intention: HIRM research backlog. P0 (blocks publication): prior art deep-read (Tononi IIT 3.0/4.0, D** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#51](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/51) · merged, checks green
 - 2026-12-18 `wo-20261218-e764a6e3` **Greg did: Jenna's model-switching Limen is the mirror of your Prediction 2** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#49](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/49) · merged, checks green
 - 2026-12-17 `wo-20261217-070db2b1` **Greg did: Your 30,000-word FEP report predates the finding that R is inert** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#47](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/47) · merged, checks green
@@ -54,7 +55,7 @@ None.
 - 2026-11-29 `wo-20261129-4c44a424` **Run phase-randomization control on real Sleep-EDF data** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#5](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/5) · merged, checks green
 - 2026-11-28 `wo-20261128-70d7e4ae` **Prototype for a pitch: Test whether your Phi proxy just measures signal power** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#2](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/2), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#3](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/3) · merged, checks none (no CI on this repo)
 
-<!-- work-orders:recorded wo-20261128-70d7e4ae wo-20261128-f9dca438 wo-20261129-04b97fa3 wo-20261129-06d1ae14 wo-20261129-0ce7015f wo-20261129-2abdf919 wo-20261129-4c44a424 wo-20261129-8e45af12 wo-20261129-a350a010 wo-20261129-c24e6a7a wo-20261129-e1d2685e wo-20261130-718bce5c wo-20261130-d37cde74 wo-20261130-ff23370c wo-20261203-eb3dfb8b wo-20261204-0c6e0f2a wo-20261204-95c3b348 wo-20261212-89f0b068 wo-20261217-070db2b1 wo-20261218-e764a6e3 wo-20261220-946020d8 -->
+<!-- work-orders:recorded wo-20261128-70d7e4ae wo-20261128-f9dca438 wo-20261129-04b97fa3 wo-20261129-06d1ae14 wo-20261129-0ce7015f wo-20261129-2abdf919 wo-20261129-4c44a424 wo-20261129-8e45af12 wo-20261129-a350a010 wo-20261129-c24e6a7a wo-20261129-e1d2685e wo-20261130-718bce5c wo-20261130-d37cde74 wo-20261130-ff23370c wo-20261203-eb3dfb8b wo-20261204-0c6e0f2a wo-20261204-95c3b348 wo-20261212-89f0b068 wo-20261217-070db2b1 wo-20261218-e764a6e3 wo-20261220-838ce3c4 wo-20261220-946020d8 -->
 <!-- work-orders:end -->
 
 ## ARCHITECTURAL RECKONING — Added 2026-05-31, UPDATED 2026-07-07
