@@ -15,7 +15,8 @@
 - [x] Investigate Φ–D correlation: both read the power spectrum (phase randomization, PR #5) — proxy entanglement, not evidence of a 1-D manifold — 2026-11-29
 - [x] Exponent stability across subjects (per-subject fit + leave-one-subject-out, Sleep-EDF): best fit is Phi alone in 9 of 9 subjects; R and D exponents 0 everywhere (D^0.2 was a grid-edge artifact). See docs/next-steps/2026-12-01-hirm.md — 2026-12-01
 - [x] Formal R independence test (94,182 epochs, 9 subjects): partial rho(R, stage | Phi) = −0.332 [−0.416, −0.224], negative in 9 of 9 subjects; R adds 0.0003 log loss beyond Phi + D (p = 0.94); (Phi, R, D) supports 1 axis. Not 3D. See docs/next-steps/2026-12-20-hirm.md — 2026-12-20
-- [ ] Decide R: drop it, or rebuild it as a cross-channel measure once ≥ 20-channel data is in hand
+- [x] Reduced-law audit (94,182 epochs, 9 subjects): with R dropped, every positive D exponent is worse than Phi alone on held-out subjects (beta = 0.5 costs 0.04 log loss, beta = 1 costs 0.10; 1 of 9 subjects improves at 0.5, 0 of 9 at 1). Product beats additive in all 8 matched cells but only one is nominally significant. Alpha is not identifiable by rank (all alpha > 0 give the same order when beta = 0). See docs/next-steps/2026-12-20-hirm.md — 2026-12-20
+- [ ] Decide R: drop it, or rebuild it as a cross-channel measure once ≥ 20-channel data is in hand (reduced-law audit now points to drop; NEEDS DAVID question in docs/next-steps/2026-12-20-hirm.md)
 - [ ] Decide what Granger's direction means for HIRM (coupling rises in deep sleep): reframe the integration axis as integration–differentiation balance, or treat coupling as its own axis
 - [ ] Add normalisation sensitivity (min-max vs rank flips mult/add) to the MC Paper 4 audit report in the multiplicative-composition repo
 

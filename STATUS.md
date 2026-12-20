@@ -73,6 +73,12 @@ The multiplicative composition results validate HIRM's form but challenge its sp
 **RC-01: Fit exponents empirically. ✅ DONE (2026-07-07)**
 Best fit: Φ^2.0 × R^0.0 × D^0.2 (ρ = 0.804). Unit exponents Φ¹ × R¹ × D¹ score ρ = 0.778 — 2.6 points worse. Previous estimate of Φ^0.8 × R^0.05 × D^0.4 was from smaller analysis; full audit confirms R exponent ≈ 0.
 
+*2026-12-20 correction:* the Φ exponent in that grid is not identified. With R
+and D exponents at 0, every α > 0 gives the same rank order, so `Φ^2` and `Φ^1`
+score identically up to floating-point tie-breaking; the "2.0" is the grid point
+that won the tie, not a measurement. Quote `C = Φ^α` with α unidentifiable, not
+`Φ^2`. See `reduced_law_audit.json`.
+
 **RC-02: Evaluate R's independence. ✅ DONE (2026-07-07)**
 **Result: R is INERT with current proxy.**
 - Cohen's d = −0.020 (zero) between conscious and unconscious states
@@ -81,6 +87,19 @@ Best fit: Φ^2.0 × R^0.0 × D^0.2 (ρ = 0.804). Unit exponents Φ¹ × R¹ × D
 - R ↔ Φ correlation: r = 0.30 (moderate, not independent)
 - 2026-12-20 formal re-test (94,182 epochs, 9 subjects): partial Spearman of R vs stage given Φ = −0.332 [−0.416, −0.224], negative in 9 of 9 subjects; beyond Φ + D, R changes held-out log loss by 0.0003 (paired sign-flip p = 0.94); parallel analysis of (Φ, R, D) retains 1 axis. R is not a third dimension, and its unique component runs opposite to the theory. Details: `docs/next-steps/2026-12-20-hirm.md`.
 - NOTE: Previous STATUS.md stated "Cohen's d = 1.29" — this was from a smaller analysis. The full 94K-epoch batch shows d ≈ 0. The previous value may have been from a single subject or from R_theory (which has an artificial 2× multiplier inflating apparent variance). R_theory is exactly 1 + 2·R_obs, a positive rescaling with identical rank results, not a second measure.
+
+**Reduced law `C = Φ^α × D^β` — 2026-12-20 (wo-20261220-838ce3c4).** With R
+dropped, D inside the composed scalar is not supported: every β > 0 is worse
+than Φ alone on held-out subjects (β = 0.5 costs 0.04 log loss, β = 1 costs
+0.10; 1 of 9 subjects improves at β = 0.5, none at β = 1). Product is slightly
+better than additive in all 8 matched (α, β > 0) cells, but both sit below Φ
+alone and only one cell is nominally significant. α is unidentifiable from rank
+(all α > 0 give the same order when β = 0), so the earlier `Φ^2` is a grid-tie
+artifact, not a measured exponent. D's earlier held-out gain survives only as a
+separate two-regressor covariate, not as a factor of C. Code:
+`Empirical/Analysis/reduced_law_audit.js`; results:
+`Empirical/Results/MC_Additive_Audit/reduced_law_audit.json`; decision needed in
+`docs/next-steps/2026-12-20-hirm.md` (NEEDS DAVID).
 
 **RC-03: Invert the construction method. ⏳ PENDING**
 Still needed. Paper 2's information geometry approach: discover axes from Fisher metric on EEG data.
