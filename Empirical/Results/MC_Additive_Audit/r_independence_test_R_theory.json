@@ -112,6 +112,14 @@
     },
     "median_per_subject": -0.22338258606299577
   },
+  "partial_spearman_R_stage_given_Phi_uncapped": {
+    "pooled": -0.17593218086756968,
+    "n_uncapped": 27881,
+    "bootstrap_95ci": {
+      "low": -0.21279310146276484,
+      "high": -0.09199975865438105
+    }
+  },
   "loso_models": {
     "Phi": {
       "per_subject_log_loss": {

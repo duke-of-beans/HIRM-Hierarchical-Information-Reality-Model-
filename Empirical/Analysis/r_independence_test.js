@@ -383,6 +383,12 @@ function analyse(rows, rKey, options = {}) {
   const partialPerSubject = perSubjectPartial(rows, 'R', 'target', ['Phi']);
   const partialGivenPhiDPerSubject = perSubjectPartial(rows, 'R', 'target', ['Phi', 'D']);
 
+  const uncappedRows = rows.filter(r => !atCap(r.R));
+  const uncappedSubjects = [...new Set(uncappedRows.map(r => r.subject))].sort();
+  const resR3 = withinSubjectResiduals(uncappedRows, 'R', ['Phi']);
+  const resT3 = withinSubjectResiduals(uncappedRows, 'target', ['Phi']);
+  const partialUncapped = pooledResidualCorrelation(resR3, resT3, uncappedSubjects);
+
   const sets = {
     Phi: ['Phi'], 'Phi+R': ['Phi', 'R'], 'Phi+D': ['Phi', 'D'], 'Phi+D+R': ['Phi', 'D', 'R'],
   };
@@ -419,6 +425,11 @@ function analyse(rows, rKey, options = {}) {
       pooled: partialRStageGivenPhiD, bootstrap_95ci: ciR2,
       per_subject: partialGivenPhiDPerSubject,
       median_per_subject: median(Object.values(partialGivenPhiDPerSubject)),
+    },
+    partial_spearman_R_stage_given_Phi_uncapped: {
+      pooled: partialUncapped,
+      n_uncapped: uncappedRows.length,
+      bootstrap_95ci: bootstrapCorrelation(resR3, resT3, uncappedSubjects, reps, 24680),
     },
     loso_models: modelStats,
     nested_model_comparisons: comparison,

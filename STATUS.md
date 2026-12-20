@@ -64,7 +64,8 @@ Best fit: Φ^2.0 × R^0.0 × D^0.2 (ρ = 0.804). Unit exponents Φ¹ × R¹ × D
 - R_obs mean: conscious = 0.9903, unconscious = 0.9908 (identical)
 - Optimal exponent = 0.0 across all model types
 - R ↔ Φ correlation: r = 0.30 (moderate, not independent)
-- NOTE: Previous STATUS.md stated "Cohen's d = 1.29" — this was from a smaller analysis. The full 94K-epoch batch shows d ≈ 0. The previous value may have been from a single subject or from R_theory (which has an artificial 2× multiplier inflating apparent variance).
+- 2026-12-20 formal re-test (94,182 epochs, 9 subjects): partial Spearman of R vs stage given Φ = −0.332 [−0.416, −0.224], negative in 9 of 9 subjects; beyond Φ + D, R changes held-out log loss by 0.0003 (paired sign-flip p = 0.94); parallel analysis of (Φ, R, D) retains 1 axis. R is not a third dimension, and its unique component runs opposite to the theory. Details: `docs/next-steps/2026-12-20-hirm.md`.
+- NOTE: Previous STATUS.md stated "Cohen's d = 1.29" — this was from a smaller analysis. The full 94K-epoch batch shows d ≈ 0. The previous value may have been from a single subject or from R_theory (which has an artificial 2× multiplier inflating apparent variance). R_theory is exactly 1 + 2·R_obs, a positive rescaling with identical rank results, not a second measure.
 
 **RC-03: Invert the construction method. ⏳ PENDING**
 Still needed. Paper 2's information geometry approach: discover axes from Fisher metric on EEG data.
