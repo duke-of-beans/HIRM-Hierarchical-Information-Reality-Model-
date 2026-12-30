@@ -1,0 +1,15 @@
+{
+  "ran": true,
+  "result": "On synthetic inputs in (0,1], product, min and geometric mean all collapse to 0 when one factor is 0, while additive gives 0.533 for (0,.8,.8). The product has degree-3 homogeneity (scale exponent 3.0 vs 1.0 for the others) and elasticity exactly 1.0 for each factor everywhere (additive/geomean 0.333, min about 0.333 mean but 0 at ties). Product and geomean are monotone transforms of each other, so they rank identically.",
+  "data": "Synthetic: fixed points (0,.8,.8), (.5,.6,.7), (.5,.5,.5) and 20000 uniform random triples in [0.05,1], seed 0",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Compare product vs min rankings of states using real Phi, R, D proxies from the Sleep-EDF or propofol analysis scripts",
+      "why": "Product and geomean rank identically, so only product vs min can change conclusions on real data.",
+      "obvious": true,
+      "repo": "duke-of-beans/HIRM",
+      "needs_david": null
+    }
+  ]
+}
