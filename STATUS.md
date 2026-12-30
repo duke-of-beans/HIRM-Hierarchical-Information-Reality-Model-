@@ -1,12 +1,12 @@
-Last Updated: 2026-12-20
-Last Recorded: wo-20261220-838ce3c4 — Intention: MC Paper 4 additive audit COMPLETE on Sleep-EDF (94K epochs, 9 subjects). R dimension has
+Last Updated: 2026-12-30
+Last Recorded: wo-20261230-7c148ece — Greg did: Test HIRM's equation as pure math, as you asked in May
 
 ---
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-20T19:19:11.350Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-30T16:03:58.743Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** hirm (HIRM, research)
 
@@ -21,6 +21,15 @@ Nothing.
 | `wo-20261129-889415b7` | hirm | drafted | Propofol scoring on G7, files 64-80 | 2026-11-29 |
 | `wo-20261129-cfeec1ae` | hirm | landed | Rerun propofol scoring on G7 after pymatreader install; commit summary | 2026-11-30 |
 | `wo-20261220-1c664931` | hirm | drafted | Intention: HIRM research backlog. P0 (blocks publication): prior art deep-read (Tononi IIT 3.0/4.0, D | 2026-12-20 |
+| `wo-20261220-66e61fae` | hirm | drafted | Intention: MC Paper 4 additive audit COMPLETE on Sleep-EDF (94K epochs, 9 subjects). R dimension has | 2026-12-20 |
+| `wo-20261222-6fb6215d` | hirm | drafted | Greg did: Your 30,000-word FEP report is half your prior-art read | 2026-12-22 |
+| `wo-20261222-76d29d3f` | hirm | drafted | Greg gets it himself: Where the Oct 2025 'Free energy principle integration' report lives as a file, if anywhere | 2026-12-22 |
+| `wo-20261223-38647025` | hirm | drafted | Greg did: Greg's memory history could be your Prediction 2 test bed | 2026-12-23 |
+| `wo-20261223-6117a696` | hirm | drafted | Greg did: Sort your 22 HIRM predictions by which ones survive 'R is inert' | 2026-12-23 |
+| `wo-20261223-c500a0d6` | hirm | drafted | Prototype for a pitch: Write the credit terms for relational-R before the paper | 2026-12-23 |
+| `wo-20261225-8607c921` | hirm | drafted | Greg did: Check whether self-organized criticality explains your sleep-data 'criticality' | 2026-12-25 |
+| `wo-20261227-15de895a` | hirm | drafted | Greg gets it himself: First search HIRM past chats for why the no-scipy/numpy rule was introduced, then only if chats do not answer it, pull the relevant HIRM Logs/BUILD_STATUS.md entries and crash no | 2026-12-27 |
+| `wo-20261230-de014a05` | hirm | drafted | Greg gets it himself: Where does phenomena_catalog_compressed.md live as a file in the HIRM repo? | 2026-12-30 |
 
 ### Receipts
 
@@ -32,6 +41,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-30 `wo-20261230-7c148ece` **Greg did: Test HIRM's equation as pure math, as you asked in May** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#55](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/55) · merged, checks green
 - 2026-12-20 `wo-20261220-838ce3c4` **Intention: MC Paper 4 additive audit COMPLETE on Sleep-EDF (94K epochs, 9 subjects). R dimension has** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#53](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/53) · merged, checks green
 - 2026-12-20 `wo-20261220-946020d8` **Intention: HIRM research backlog. P0 (blocks publication): prior art deep-read (Tononi IIT 3.0/4.0, D** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#51](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/51) · merged, checks green
 - 2026-12-18 `wo-20261218-e764a6e3` **Greg did: Jenna's model-switching Limen is the mirror of your Prediction 2** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#49](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/49) · merged, checks green
@@ -41,21 +51,8 @@ None.
 - 2026-12-12 `wo-20261204-0c6e0f2a` **Greg did: A new EEG paper may name a second dataset for replication** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#41](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/41) · merged, checks green
 - 2026-12-12 `wo-20261204-95c3b348` **Greg did: Test a Fisher-metric stage distance on your 94K sleep epochs** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#42](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/42) · merged, checks green
 - 2026-12-01 `wo-20261128-f9dca438` **Intention: HIRM research backlog. P0 (blocks publication): prior art deep-read (Tononi IIT 3.0/4.0, D** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#38](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/38) · merged, checks green
-- 2026-11-30 `wo-20261130-ff23370c` **Propofol surrogate test and audit: results, write-up, STATUS and BACKLOG** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#30](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/30), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#27](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/27), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#31](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/31), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#32](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/32), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#29](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/29), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#25](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/25), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#33](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/33) · merged, checks green
-- 2026-11-30 `wo-20261129-8e45af12` **Propofol scoring on G7, files 16-32** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#17](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/17), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#25](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/25) · merged, checks green
-- 2026-11-30 `wo-20261130-d37cde74` **Propofol results: fold in the last 7 recordings (all 80)** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#35](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/35), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#36](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/36) · merged, checks green
-- 2026-11-30 `wo-20261129-2abdf919` **Propofol scoring on G7, files 48-64** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#27](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/27), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#29](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/29) · merged, checks green
-- 2026-11-30 `wo-20261129-e1d2685e` **Propofol scoring on G7, files 32-48** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#18](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/18), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#26](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/26) · merged, checks green
-- 2026-11-30 `wo-20261129-0ce7015f` **Propofol scoring on G7, files 0-16** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#22](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/22) · merged, checks green
-- 2026-11-30 `wo-20261130-718bce5c` **Propofol scoring: optional thread cap for parallel fleet jobs** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#21](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/21) · merged, checks green
-- 2026-11-30 `wo-20261129-a350a010` **Remove stray .pyc files a fleet run committed under structure_proxies** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#19](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/19) · merged, checks green
-- 2026-11-29 `wo-20261129-04b97fa3` **Propofol run: fix label matching, chunked runs, score data on G7, commit results** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#11](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/11) · merged, checks green
-- 2026-11-29 `wo-20261129-c24e6a7a` **Run structure-proxy surrogate test and audit on Cambridge propofol data on G7** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#10](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/10) · merged, checks green
-- 2026-11-29 `wo-20261129-06d1ae14` **Find HIRM proxies that read structure, not power; rerun MC audit with them** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#7](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/7), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#8](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/8) · merged, checks green
-- 2026-11-29 `wo-20261129-4c44a424` **Run phase-randomization control on real Sleep-EDF data** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#5](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/5) · merged, checks green
-- 2026-11-28 `wo-20261128-70d7e4ae` **Prototype for a pitch: Test whether your Phi proxy just measures signal power** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#2](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/2), [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#3](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/3) · merged, checks none (no CI on this repo)
 
-<!-- work-orders:recorded wo-20261128-70d7e4ae wo-20261128-f9dca438 wo-20261129-04b97fa3 wo-20261129-06d1ae14 wo-20261129-0ce7015f wo-20261129-2abdf919 wo-20261129-4c44a424 wo-20261129-8e45af12 wo-20261129-a350a010 wo-20261129-c24e6a7a wo-20261129-e1d2685e wo-20261130-718bce5c wo-20261130-d37cde74 wo-20261130-ff23370c wo-20261203-eb3dfb8b wo-20261204-0c6e0f2a wo-20261204-95c3b348 wo-20261212-89f0b068 wo-20261217-070db2b1 wo-20261218-e764a6e3 wo-20261220-838ce3c4 wo-20261220-946020d8 -->
+<!-- work-orders:recorded wo-20261128-f9dca438 wo-20261203-eb3dfb8b wo-20261204-0c6e0f2a wo-20261204-95c3b348 wo-20261212-89f0b068 wo-20261217-070db2b1 wo-20261218-e764a6e3 wo-20261220-838ce3c4 wo-20261220-946020d8 wo-20261230-7c148ece -->
 <!-- work-orders:end -->
 
 ## ARCHITECTURAL RECKONING — Added 2026-05-31, UPDATED 2026-07-07
