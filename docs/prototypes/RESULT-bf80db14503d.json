@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "HIRM's integration term Phi (min-partition bipartition mutual information, clipped at 0) never went negative and stayed within [0,1] bit on the four toy systems: independent 0.000, two copied bits 1.000, XOR 1.000, noisy copy (eps=0.10) 0.531. The redundancy trap appears in the naive whole-minus-parts formula, negative for every correlated system (copied -1.000, XOR -1.000, noisy -0.531), while the coded Phi misbehaves differently: it scores a fully redundant copy as maximally integrated, identical to genuine XOR synergy, so it cannot tell redundancy from integration.",
+  "data": "Exact enumerated joint distributions over 2-3 binary variables: independent bits, two copied bits, an XOR pair (X,Y,X^Y), and a 10% noisy copy. Pure stdlib (math/itertools); no sampling or external data.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Add an intervention-based effective-information Phi on the minimum information partition behind a flag and rerun the same four toys.",
+      "why": "It directly tests whether a redundancy-aware measure separates copied bits from XOR where the current coded Phi does not.",
+      "obvious": true,
+      "repo": "silentampersand/HIRM",
+      "needs_david": null
+    },
+    {
+      "task": "Run the same redundancy probe on the committed Sleep-EDF Phi values to check whether highly correlated epochs inflate Phi in the real 94,182-epoch batch.",
+      "why": "It tells us whether the redundancy false positive seen on toys actually contaminates the empirical Phi used in the fits.",
+      "obvious": true,
+      "repo": "silentampersand/HIRM",
+      "needs_david": null
+    },
+    {
+      "task": "Decide whether HIRM's Phi should be redefined with intervention-based effective information or kept as observational bipartition mutual information, and update component_definitions.md accordingly.",
+      "why": "The toy result shows the observational form cannot distinguish redundancy from synergy, which is a definitional choice for the framework.",
+      "obvious": false,
+      "repo": "silentampersand/HIRM",
+      "needs_david": null
+    }
+  ]
+}
