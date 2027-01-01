@@ -1,12 +1,12 @@
-Last Updated: 2026-12-30
-Last Recorded: wo-20261230-3ad812da — Greg did: Does HIRM's integration term go negative when parts are redundant?
+Last Updated: 2027-01-01
+Last Recorded: wo-20270101-53822968 — Greg did: pymdp 1.0.6 is out; check your active-inference tests against it
 
 ---
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-30T19:15:08.802Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2027-01-01T05:05:50.003Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** hirm (HIRM, research)
 
@@ -41,6 +41,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2027-01-01 `wo-20270101-53822968` **Greg did: pymdp 1.0.6 is out; check your active-inference tests against it** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#59](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/59) · merged, checks green
 - 2026-12-30 `wo-20261230-3ad812da` **Greg did: Does HIRM's integration term go negative when parts are redundant?** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#57](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/57) · merged, checks green
 - 2026-12-30 `wo-20261230-7c148ece` **Greg did: Test HIRM's equation as pure math, as you asked in May** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#55](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/55) · merged, checks green
 - 2026-12-20 `wo-20261220-838ce3c4` **Intention: MC Paper 4 additive audit COMPLETE on Sleep-EDF (94K epochs, 9 subjects). R dimension has** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#53](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/53) · merged, checks green
@@ -51,9 +52,8 @@ None.
 - 2026-12-12 `wo-20261203-eb3dfb8b` **Prototype for a pitch: Greg and kid Greg may be a free test of 'relational history'** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#40](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/40) · merged, checks green
 - 2026-12-12 `wo-20261204-0c6e0f2a` **Greg did: A new EEG paper may name a second dataset for replication** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#41](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/41) · merged, checks green
 - 2026-12-12 `wo-20261204-95c3b348` **Greg did: Test a Fisher-metric stage distance on your 94K sleep epochs** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#42](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/42) · merged, checks green
-- 2026-12-01 `wo-20261128-f9dca438` **Intention: HIRM research backlog. P0 (blocks publication): prior art deep-read (Tononi IIT 3.0/4.0, D** (hirm) — [duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-#38](https://github.com/duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/pull/38) · merged, checks green
 
-<!-- work-orders:recorded wo-20261128-f9dca438 wo-20261203-eb3dfb8b wo-20261204-0c6e0f2a wo-20261204-95c3b348 wo-20261212-89f0b068 wo-20261217-070db2b1 wo-20261218-e764a6e3 wo-20261220-838ce3c4 wo-20261220-946020d8 wo-20261230-3ad812da wo-20261230-7c148ece -->
+<!-- work-orders:recorded wo-20261203-eb3dfb8b wo-20261204-0c6e0f2a wo-20261204-95c3b348 wo-20261212-89f0b068 wo-20261217-070db2b1 wo-20261218-e764a6e3 wo-20261220-838ce3c4 wo-20261220-946020d8 wo-20261230-3ad812da wo-20261230-7c148ece wo-20270101-53822968 -->
 <!-- work-orders:end -->
 
 ## ARCHITECTURAL RECKONING — Added 2026-05-31, UPDATED 2026-07-07
