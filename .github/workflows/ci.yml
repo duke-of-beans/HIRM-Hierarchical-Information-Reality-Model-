@@ -1,0 +1,22 @@
+name: ci
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy scipy pytest
+      - run: python -m pytest -q Empirical/Analysis/test_fisher_stage_distance.py Empirical/Analysis/test_phase_randomization.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: node Empirical/Analysis/test_exponent_stability.js

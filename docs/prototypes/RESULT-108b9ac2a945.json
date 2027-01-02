@@ -1,0 +1,10 @@
+{"ran": false,
+ "result": "Repo already had 3 test files (test_fisher_stage_distance.py, test_phase_randomization.py, test_exponent_stability.js) but no CI running them; added .github/workflows/ci.yml to run them, and pages.yml to publish docs/ via GitHub Pages. Not executed here: scipy is not installed in the sandbox.",
+ "data": "Empirical/Analysis existing tests; workflow files only",
+ "not_run_because": "sandbox lacks scipy and cannot run GitHub Actions; Pages must be enabled (source: GitHub Actions) in repo settings",
+ "needs": {"python": ["numpy", "scipy", "pytest"], "npm": [], "gpu": false, "command": "python -m pytest -q Empirical/Analysis/test_fisher_stage_distance.py Empirical/Analysis/test_phase_randomization.py"},
+ "next": [
+  {"task": "Enable GitHub Pages (source: GitHub Actions) on duke-of-beans/HIRM-Hierarchical-Information-Reality-Model- and confirm ci and pages runs go green", "why": "The deploy workflow fails until Pages is enabled.", "obvious": true, "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-", "needs_david": "Repo settings change needs his GitHub credentials."},
+  {"task": "Add a docs/index.md landing page so the Pages deploy has a root document", "why": "docs/ has no index, so the live URL would 404 at root.", "obvious": true, "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-", "needs_david": null},
+  {"task": "Repeat CI plus deploy for Thalamic", "why": "Order covers both repos; this worktree was HIRM only.", "obvious": true, "repo": "duke-of-beans/Thalamic", "needs_david": null}
+ ]}
